@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- PyInstaller build output ----
+build/
+dist/
+*.spec.bak
+
+# ---- Third-party binary (users download cloudflared themselves) ----
+cloudflared.exe
+
+# ---- Stray root-level icon drop (the real source is assets/icon-source.png) ----
+# Leading slash = repo root only, so assets/icon.png is still tracked.
+/icon.png
+
+# ---- Runtime-generated files (written next to the exe by the app) ----
+shareurl_settings.json
+shareurl.log
+shareurl.log.*
+
+# ---- Local tooling / editor ----
+.claude/settings.local.json
+.vscode/
+.idea/
+*.swp
+
+# ---- OS cruft ----
+Thumbs.db
+desktop.ini
+.DS_Store
